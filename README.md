@@ -6,6 +6,8 @@ I'm a University of Toronto Computer Science graduate and now a final-year Compu
 
 ### Right now
 
-- **Researching device authentication for industrial control systems.** My capstone project, Invarynt, fingerprints RS-485 transceivers by their physical-layer signatures, giving ICS/OT networks a way to tell real devices from impostors. *Participants' Choice Award, Technology Project Showcase 2026.*
+- **Researching device authentication for industrial control systems.** My capstone project, Invarynt, fingerprints RS-485 transceivers by their physical-layer signatures, giving ICS/OT networks a system to detect authorized devices from impostors. *Participants' Choice Award, Technology Project Showcase 2026.*
 - **Working in information security** as an intern.
 - **Training as a volunteer at the Diefenbunker**, Canada's Cold War Museum, guiding visitors through the history of Canadian military communications.
+
+[Portfolio](https://sheil.la) · [LinkedIn](https://www.linkedin.com/in/sheilla-shojaie)
